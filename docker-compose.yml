@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  weather:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      OPENWEATHER_API_KEY: "Ваш апи"
+      CITY: "Moscow"
